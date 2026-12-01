@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Expanded Title for Brand Keyword SEO -->
+<title>ISM | ISM FOR THE PEOPLE — Official Store (ISMFTP / ISM FTP)</title>
+
+<!-- Canonical URL -->
+<link rel="canonical" href="https://ismforthepeople.org">
+
+<!-- Meta Description for Search Engine Indexing -->
+<meta name="description" content="Official website for ISM FOR THE PEOPLE (ISMFTP / ISM FTP). Independent label exploring apparel, accessories, contraband, and vaulted archive releases.">
+
+<!-- Open Graph / Social Sharing Tags -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="ISM | ISM FOR THE PEOPLE — Official Store (ISMFTP)">
+<meta property="og:description" content="Official website for ISM FOR THE PEOPLE (ISMFTP). Shop limited-edition archive streetwear, belts, watches, and tees.">
+<meta property="og:url" content="https://ismforthepeople.org">
+<meta property="og:image" content="https://ismforthepeople.org/images/ISMLOGO.png">
+
+<!-- Google Analytics 4 Tag -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZJX17Y4NTW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-ZJX17Y4NTW');
+</script>
+
+<!-- Schema Markup (Organization + ItemList Catalog for Google Image SEO) -->
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "ISM For The People",
+    "alternateName": ["ISM", "ISM FTP", "ISMFTP", "ismforthepeople"],
+    "url": "https://ismforthepeople.org",
+    "logo": "https://ismforthepeople.org/images/ISMLOGO.png",
+    "sameAs": [
+      "https://instagram.com/ismforthepeople"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "ISM FOR THE PEOPLE Products",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "Product",
+          "name": "ISM Contraband Tank Watch",
+          "image": "https://ismforthepeople.org/images/ism-tiffany-contraband-tank.png",
+          "description": "ISM Contraband Tank Watch by ISM FOR THE PEOPLE.",
+          "brand": {
+            "@type": "Brand",
+            "name": "ISM FOR THE PEOPLE"
+          },
+          "offers": {
+            "@type": "Offer",
+            "priceCurrency": "USD",
+            "price": "120.00",
+            "availability": "https://schema.org/InStock"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Product",
+          "name": "ISM Road Runna Tee",
+          "image": "https://ismforthepeople.org/images/ism-road-runna-tee-homepage.png",
+          "description": "ISM Road Runna Cut and Sew Tee by ISM FOR THE PEOPLE.",
+          "brand": {
+            "@type": "Brand",
+            "name": "ISM FOR THE PEOPLE"
+          },
+          "offers": {
+            "@type": "Offer",
+            "priceCurrency": "USD",
+            "price": "50.00",
+            "availability": "https://schema.org/InStock"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Product",
+          "name": "ISM Snakeskin Belts",
+          "image": "https://ismforthepeople.org/images/ism-snakeskin-belts.png",
+          "description": "Snakeskin ISM Belt with Brushed Metal Buckle by ISM FOR THE PEOPLE.",
+          "brand": {
+            "@type": "Brand",
+            "name": "ISM FOR THE PEOPLE"
+          },
+          "offers": {
+            "@type": "Offer",
+            "priceCurrency": "USD",
+            "price": "100.00",
+            "availability": "https://schema.org/InStock"
+          }
+        }
+      }
+    ]
+  }
+]
+</script>
+
+<!-- Favicons & Manifest -->
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="manifest" href="/images/site.webmanifest">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#F0EAD6;
+    color:#fff;
+    font-family:Helvetica, Arial, sans-serif;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+.hero{
+    padding:3rem 1rem;
+    display:flex;
+    justify-content:center;
+}
+
+.hero h1{
+    display:flex;
+    justify-content:center;
+    width:100%;
+}
+
+.logo{
+    width:min(700px,90vw);
+    height:auto;
+}
+
+/* HORIZONTAL SCROLL GALLERY */
+
+.gallery{
+    display:flex;
+    gap:12px;
+    overflow-x:auto;
+    overflow-y:hidden;
+    padding:0 1rem 1rem;
+    scroll-snap-type:x mandatory;
+    -webkit-overflow-scrolling:touch;
+}
+
+.gallery::-webkit-scrollbar{
+    display:none;
+}
+
+.gallery a{
+    flex:0 0 auto;
+    width:min(80vw,450px);
+    scroll-snap-align:start;
+}
+
+.gallery img{
+    width:100%;
+    aspect-ratio:4/5;
+    object-fit:cover;
+    transition:.3s ease;
+}
+
+.gallery img:hover{
+    opacity:.85;
+}
+
+.products{
+    max-width:1200px;
+    margin:0 auto;
+    padding:5rem 1rem 3rem;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:60px;
+    justify-items:center;
+}
+
+.product{
+    text-align:center;
+    width:100%;
+    max-width:320px;
+}
+
+/* PRODUCT IMAGES */
+
+.watch{
+    width:100%;
+    height:340px;
+    object-fit:contain;
+    margin-bottom:1rem;
+    transition:.3s ease;
+}
+
+.tee{
+    width:100%;
+    height:420px;
+    object-fit:contain;
+    margin-bottom:1rem;
+    transition:.3s ease;
+}
+
+.belt{
+    width:100%;
+    height:340px;
+    object-fit:contain;
+    margin-bottom:1rem;
+    transition:.3s ease;
+}
+
+.watch:hover,
+.tee:hover,
+.belt:hover{
+    opacity:.85;
+}
+
+.product h3{
+    font-size:1rem;
+    font-style:italic;
+    font-weight:700;
+    letter-spacing:.05em;
+
+    background:linear-gradient(
+        90deg,
+        #ff2b2b,
+        #00ff66,
+        #ffd400
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    background-clip:text;
+}
+
+.product .price{
+    font-size:0.95rem;
+    font-weight:600;
+    margin-top:0.3rem;
+    color:#800000; /* Maroon lettering */
+}
+
+.about{
+    max-width:700px;
+    margin:0 auto;
+    padding:3rem 1.5rem 1rem;
+    text-align:center;
+}
+
+.about h2{
+    margin-bottom:1rem;
+    font-size:.9rem;
+    text-transform:uppercase;
+    letter-spacing:.2em;
+    font-style:italic;
+
+    background:linear-gradient(
+        90deg,
+        #ff2b2b,
+        #00ff66,
+        #ffd400
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    background-clip:text;
+}
+
+.about p{
+    line-height:1.8;
+
+    background:linear-gradient(
+        90deg,
+        #ff2b2b,
+        #00ff66,
+        #ffd400
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    background-clip:text;
+}
+
+.policy-note {
+    text-align: center;
+    font-size: 0.75rem;
+    padding: 1rem 1.5rem 2rem;
+
+    background: linear-gradient(
+        90deg,
+        #ff2b2b,
+        #00ff66,
+        #ffd400
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    background-clip:text;
+}
+
+footer{
+    text-align:center;
+    padding:3rem 1rem;
+}
+
+.footer-links{
+    margin-bottom:1rem;
+}
+
+.footer-links a{
+    margin:0 .75rem;
+    font-style:italic;
+
+    background:linear-gradient(
+        90deg,
+        #ff2b2b,
+        #00ff66,
+        #ffd400
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    background-clip:text;
+}
+
+.copyright{
+    font-size:.85rem;
+
+    background:linear-gradient(
+        90deg,
+        #ff2b2b,
+        #00ff66,
+        #ffd400
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    background-clip:text;
+}
+
+@media(min-width:768px){
+
+.product-grid{
+    grid-template-columns:repeat(2,320px);
+    justify-content:center;
+}
+
+}
+
+@media(min-width:1200px){
+
+.product-grid{
+    grid-template-columns:repeat(3,320px);
+    justify-content:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <h1>
+        <img src="/images/ISMLOGO.png" alt="ISM FOR THE PEOPLE (ISMFTP) - Official Store Logo" class="logo">
+    </h1>
+</section>
+
+<section class="gallery">
+
+    <a href="/ism-snakeskin-belts">
+        <img src="/images/ism-lake-rose-snakeskin-belt1.jpg" alt="ISM LakeRose Snakeskin Belt - ISM FOR THE PEOPLE">
+    </a>
+
+    <a href="/ism-snakeskin-belts">
+        <img src="/images/ism-lake-rose-snakeskin-belt2.jpg" alt="ISM LakeRose Snakeskin Belt Detail - ISM FOR THE PEOPLE">
+    </a>
+
+    <a href="/ism-road-runna-cut-and-sew-tee">
+        <img src="/images/ism-road-runna-tee-front.jpeg" alt="ISM Road Runna Tee - ISM FOR THE PEOPLE">
+    </a>
+
+    <a href="/ism-snakeskin-belts">
+        <img src="/images/ism-bush-viper-snakeskin-belt1.jpg" alt="ISM BushViper Snakeskin Belt - ISM FTP">
+    </a>
+
+    <a href="/ism-snakeskin-belts">
+        <img src="/images/ism-bush-viper-snakeskin-belt2.jpg" alt="ISM BushViper Snakeskin Belt Close-Up - ISM FTP">
+    </a>
+
+    <a href="/ism-tiffany-contraband-tank">
+        <img src="/images/ism-tiffany-contraband-tank-homepage.jpeg" alt="ISM Contraband Collection - ISM FTP">
+    </a>
+
+</section>
+
+<section class="products">
+
+    <div class="product-grid">
+
+        <div class="product">
+            <a href="/ism-tiffany-contraband-tank">
+                <img src="/images/ism-tiffany-contraband-tank.png" alt="ISM Contraband Tank Watch - ISMFTP Archive" class="watch">
+            </a>
+            <h3>ISM Contraband Tank Watch</h3>
+            <p class="price">$120.00</p>
+        </div>
+
+        <div class="product">
+            <a href="/ism-road-runna-cut-and-sew-tee">
+                <img src="/images/ism-road-runna-tee-homepage.png" alt="ISM Road Runna Cut and Sew Tee - ISM FTP" class="tee">
+            </a>
+            <h3>ISM Road Runna Tee</h3>
+            <p class="price">$50.00</p>
+        </div>
+
+        <div class="product">
+            <a href="/ism-snakeskin-belts">
+                <img src="/images/ism-snakeskin-belts.png" alt="Snakeskin ISM Belt with Brushed Metal Buckle - ISM FOR THE PEOPLE" class="belt">
+            </a>
+            <h3>ISM Snakeskin Belts</h3>
+            <p class="price">$100.00</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="about">
+
+    <h2>About ISMFTP</h2>
+
+    <p>
+        ISM FOR THE PEOPLE (ISMFTP / ISM FTP) is an independent label exploring fashion,
+        culture, and luxury hardware through limited vaulted archive releases and seasonal collections.
+    </p>
+
+</section>
+
+<!-- Merchant Center & Customer Policy Notice -->
+<p class="policy-note">
+    All sales final. No returns or refunds.
+</p>
+
+<footer>
+
+    <div class="footer-links">
+        <a href="/archive/">Archive</a>
+        <a href="/faq/">FAQ</a>
+        <a href="https://instagram.com/ismforthepeople" target="_blank" rel="noopener">
+            Instagram
+        </a>
+    </div>
+
+    <p class="copyright">
+        © ISM FOR THE PEOPLE 2026
+    </p>
+
+</footer>
+
+</body>
+</html>
